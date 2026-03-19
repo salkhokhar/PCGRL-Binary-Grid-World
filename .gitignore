@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Project Specific
+results/tb/
+results/plots/
+results/exp/
+results/comparison_summary.csv
+models/*.zip
+!models/ppo_binary_narrow_final.zip
+!models/ppo_binary_wide_final.zip
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

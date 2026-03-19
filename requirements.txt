@@ -1,0 +1,9 @@
+gymnasium==0.28.1
+numpy
+stable-baselines3
+torch
+matplotlib
+pandas
+shimmy
+tensorboard
+tqdm
